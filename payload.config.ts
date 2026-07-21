@@ -31,7 +31,7 @@ export default buildConfig({
   collections: [Users, Media, Pages, BusinessLines, Solutions, Cases, AISourceContent, SEOMetadata, Team, Certifications, KnowledgeBase, ContactMessages, Testimonials, IndustryCategories],
   globals: [SiteSettings],
   editor: lexicalEditor({}),
-  db: postgresAdapter({ pool: { connectionString: process.env.DATABASE_URL || "" }, push: true }),
+  db: postgresAdapter({ pool: { connectionString: process.env.DATABASE_URL || "" }, push: false }),
   email: nodemailerAdapter({
     defaultFromAddress: "noreply@zhongheng.com",
     defaultFromName: "中恒蜂创",

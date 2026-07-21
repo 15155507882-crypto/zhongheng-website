@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 
 const MENU = [
   { key: "dashboard", label: "概览", icon: "📊", href: "/admin-manage" },
+  { key: "media", label: "图片管理", icon: "🖼️", href: "/admin-manage/media" },
   { key: "settings", label: "站点设置", icon: "⚙️", href: "/admin-manage/settings" },
   { key: "cases", label: "项目案例", icon: "📁", href: "/admin-manage/cases" },
   { key: "solutions", label: "解决方案", icon: "📋", href: "/admin-manage/solutions" },

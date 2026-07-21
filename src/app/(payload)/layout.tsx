@@ -1,7 +1,36 @@
-/**
- * Payload Admin & API — 独立布局
- * 不使用自定义 CSS / body class，避免干扰 Payload 内部渲染
- */
-export default function PayloadLayout({ children }: { children: React.ReactNode }) {
-  return children;
+import config from '@payload-config'
+import '@payloadcms/next/css'
+import {
+  handleServerFunctions,
+  RootLayout,
+} from '@payloadcms/next/layouts'
+import type { ServerFunctionClient } from 'payload'
+import React from 'react'
+
+import { importMap } from './admin/importMap.js'
+
+const serverFunction: ServerFunctionClient = async (args) => {
+  'use server'
+
+  return handleServerFunctions({
+    ...args,
+    config,
+    importMap,
+  })
+}
+
+export default function Layout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <RootLayout
+      config={config}
+      importMap={importMap}
+      serverFunction={serverFunction}
+    >
+      {children}
+    </RootLayout>
+  )
 }
