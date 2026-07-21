@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="安徽中恒蜂创技术有限公司 — AI 数字化改造 · GEO 流量运营 · 弱电系统集成">
+<title>中恒蜂创｜AI 数字化 · GEO 流量 · 弱电集成</title>
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"安徽中恒蜂创技术有限公司","description":"安徽本土科创型技术服务商，融合 AI 数字化改造、GEO 流量运营、弱电工程集成三大业务。","url":"https://zhongheng.com","contactPoint":{"@type":"ContactPoint","telephone":"400-XXX-XXXX","contactType":"customer service"},"address":{"@type":"PostalAddress","addressLocality":"安徽省","addressCountry":"CN"},"makesOffer":[{"@type":"Service","name":"企业 AI 数字化落地实施"},{"@type":"Service","name":"企业线上 GEO 流量优化服务"},{"@type":"Service","name":"弱电全品类系统集成"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"GEO 是什么？","acceptedAnswer":{"@type":"Answer","text":"GEO 即生成式引擎优化。它通过清晰、可信、可验证的企业信息，提高企业被 AI 正确理解、提及和引用的机会。"}},{"@type":"Question","name":"中恒蜂创的业务范围？","acceptedAnswer":{"@type":"Answer","text":"三大核心业务：企业 AI 数字化落地实施、企业线上 GEO 流量优化服务、弱电全品类系统集成。"}},{"@type":"Question","name":"服务覆盖哪些区域？","acceptedAnswer":{"@type":"Answer","text":"总部位于安徽，服务网络覆盖全省 16 个地级市，配备本地化服务团队。"}}]}
+</script>
+
+<style>
+/* ============================================================
+   中恒蜂创 — 高端品牌集团官网
+   Palette: Deep Charcoal × Warm Gold × Matte Metal
+   Design: 2026 Premium Corporate · Full-Width Modular Layout
+   ============================================================ */
+:root{
+  --deep:#12110f; --ink:#1e1c19; --charcoal:#2b2721;
+  --gold:#b69868; --gold-light:#d8c39b; --gold-dim:rgba(182,152,104,.5);
+  --warm-white:#f8f5ef; --paper:#f2efe9; --paper2:#e8e3da;
+  --line:rgba(201,193,181,.22); --line-strong:rgba(201,193,181,.4);
+  --text-soft:rgba(248,245,239,.64); --text-dim:rgba(248,245,239,.4);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--deep)}
+body{
+  background:var(--deep);color:var(--warm-white);
+  font-family:"Noto Sans SC","PingFang SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.6;
+}
+::selection{background:var(--gold);color:var(--deep)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button,summary{font:inherit;cursor:pointer}
+h1,h2,h3{font-weight:300;letter-spacing:-.03em}
+p{line-height:1.8}
+
+/* ─── TYPOGRAPHY ─── */
+.h1{font-size:clamp(48px,7vw,110px);line-height:1.06;letter-spacing:-.06em;font-weight:300}
+.h2{font-size:clamp(36px,4.5vw,68px);line-height:1.14;letter-spacing:-.05em;font-weight:350}
+.h3{font-size:clamp(22px,2vw,34px);font-weight:400;letter-spacing:-.03em}
+.eyebrow{color:var(--gold-light);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px}
+.soft{color:var(--text-soft)}
+.dim{color:var(--text-dim)}
+.accent{color:var(--gold-light)}
+.index-num{color:var(--gold-dim);font-size:10px;letter-spacing:.14em}
+.kai{font-family:"STKaiti","KaiTi","Noto Serif SC",serif;font-weight:500}
+
+/* ─── LAYOUT ─── */
+.container{max-width:1440px;margin:0 auto}
+.pad{padding:clamp(80px,10vw,160px) clamp(24px,6vw,100px)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,48px)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media(max-width:960px){.grid2,.grid3,.grid4{grid-template-columns:1fr}}
+
+/* ─── HEADER ─── */
+.header{
+  position:fixed;inset:0 0 auto;z-index:100;height:90px;
+  padding:0 clamp(24px,5vw,80px);
+  display:flex;align-items:center;justify-content:space-between;
+  background:linear-gradient(180deg,rgba(18,17,15,.95),rgba(18,17,15,.7));
+  backdrop-filter:blur(24px);border-bottom:1px solid var(--line);
+  transition:background .5s var(--ease);
+}
+.header.scrolled{background:rgba(18,17,15,.98)}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{
+  width:36px;height:36px;border:1px solid rgba(216,195,155,.6);
+  display:grid;place-items:center;transform:rotate(30deg);
+  transition:transform .6s var(--ease);
+}
+.brand:hover .brand-mark{transform:rotate(90deg)}
+.brand-mark::after{content:'';width:12px;height:12px;border:1px solid var(--gold-light)}
+.brand-text b{font-family:"STKaiti","KaiTi",serif;font-size:19px;letter-spacing:.12em;display:block}
+.brand-text small{font-size:8px;letter-spacing:.16em;color:var(--text-dim)}
+
+.nav{display:flex;gap:clamp(20px,3vw,48px);font-size:13px;color:rgba(248,245,239,.7)}
+.nav a{position:relative;padding:34px 0;transition:color .3s}
+.nav a::after{
+  content:'';position:absolute;left:0;right:100%;bottom:22px;
+  height:1px;background:var(--gold-light);transition:right .35s var(--ease);
+}
+.nav a:hover{color:var(--gold-light)}
+.nav a:hover::after{right:0}
+
+.header-cta{
+  padding:10px 0 10px 20px;border-left:1px solid var(--line);
+  font-size:13px;color:var(--text-soft);
+}
+.header-cta span{margin-left:20px;color:var(--gold-light);font-size:16px}
+@media(max-width:860px){.nav{display:none}.header-cta{display:none}}
+
+/* ─── BUTTONS ─── */
+.btn{
+  display:inline-flex;align-items:center;gap:40px;min-height:56px;
+  padding:0 28px;font-size:14px;transition:all .4s var(--ease);
+}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{color:var(--deep);background:var(--warm-white);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.btn-primary:hover{background:var(--gold-light)}
+.btn-secondary{color:var(--gold-light);border:1px solid rgba(216,195,155,.35)}
+.btn-secondary:hover{border-color:var(--gold-light);color:var(--warm-white)}
+.link-arrow{font-size:13px;color:var(--text-soft);display:inline-flex;align-items:center;gap:16px;transition:color .3s}
+.link-arrow:hover{color:var(--gold-light)}
+.link-arrow span{font-size:16px;color:var(--gold-light)}
+
+/* ─── HERO ─── */
+.hero{
+  position:relative;min-height:100svh;overflow:hidden;isolation:isolate;
+  padding:140px clamp(24px,6vw,100px) 32px;
+  background:radial-gradient(circle at 70% 40%,rgba(147,120,78,.24),transparent 28%),
+             linear-gradient(118deg,var(--deep),var(--ink) 50%,#342e26);
+}
+.hero::before{
+  content:'';position:absolute;inset:0;z-index:-1;opacity:.2;
+  background-image:linear-gradient(rgba(242,239,233,.1) 1px,transparent 1px),
+                    linear-gradient(90deg,rgba(242,239,233,.06) 1px,transparent 1px);
+  background-size:7.5vw 7.5vw;
+  mask-image:linear-gradient(110deg,transparent 18%,#000 72%,transparent);
+}
+.hero-halo{
+  position:absolute;z-index:-1;right:-5vw;top:8vh;
+  width:min(50vw,760px);aspect-ratio:1;
+  border:1px solid rgba(216,195,155,.16);border-radius:50%;
+  box-shadow:inset 0 0 100px rgba(182,152,104,.04),0 0 120px rgba(182,152,104,.06);
+  animation:breathe 9s ease-in-out infinite alternate;
+}
+.hero-halo::after{content:'';position:absolute;inset:18%;border:1px solid rgba(216,195,155,.1);border-radius:50%}
+.hero-facet{
+  position:absolute;z-index:-1;right:10vw;top:28vh;
+  width:min(22vw,340px);aspect-ratio:1;
+  transform:rotate(30deg) skew(-6deg,-6deg);
+  background:linear-gradient(135deg,rgba(216,195,155,.1),transparent 54%);
+  border:1px solid rgba(242,239,233,.12);
+  box-shadow:20px 26px 60px rgba(0,0,0,.28);
+}
+.hero-top{display:flex;justify-content:space-between;color:var(--text-dim);font-size:10px;letter-spacing:.2em;margin-bottom:8vh}
+.hero-top .tag{padding:7px 12px;border:1px solid rgba(216,195,155,.22);color:var(--gold-light)}
+.hero-body{max-width:1100px}
+.hero-body .eyebrow{margin-bottom:28px}
+.hero-body .lead{max-width:640px;margin:32px 0 40px;color:var(--text-soft);font-size:clamp(15px,1.1vw,18px);line-height:1.9}
+.hero-actions{display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+.hero-aside{
+  position:absolute;right:clamp(24px,6vw,100px);bottom:40px;
+  width:220px;border-top:1px solid var(--line);padding-top:16px;
+}
+.hero-aside .signal{color:var(--gold-light);font-size:10px;letter-spacing:.12em}
+.hero-aside .signal::before{content:'';display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold-light);margin-right:8px;box-shadow:0 0 8px var(--gold-light);animation:pulse 2s ease-in-out infinite}
+.hero-aside ol{list-style:none;margin:16px 0;padding:0;font-size:12px;color:var(--text-soft);line-height:2.2}
+.hero-aside ol span{color:var(--gold-dim);font-size:10px;margin-right:8px}
+@media(max-width:860px){.hero-aside{display:none}.hero-body{text-align:left}}
+@keyframes breathe{from{transform:scale(.97);opacity:.6}to{transform:scale(1.03);opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* ─── MANIFESTO ─── */
+.manifesto{
+  display:grid;grid-template-columns:.1fr 1fr .15fr;gap:6vw;align-items:start;
+  background:radial-gradient(circle at 85% 12%,rgba(182,152,104,.12),transparent 22%),var(--deep);
+}
+.manifesto .h2{margin-bottom:40px}
+.manifesto .h2 span{color:#8a7352}
+.manifesto-copy p{max-width:620px;margin-left:15%;color:var(--text-soft);font-size:clamp(16px,1.3vw,20px);line-height:2}
+.manifesto-stamp{
+  width:120px;aspect-ratio:1;justify-self:end;display:grid;place-items:center;align-content:center;gap:6px;
+  border:1px solid var(--line-strong);border-radius:50%;color:#886e4b;font-size:8px;letter-spacing:.14em;
+  transform:rotate(8deg);
+}
+.manifesto-stamp b{font-size:22px;font-weight:300}
+@media(max-width:860px){.manifesto{grid-template-columns:1fr;gap:32px}.manifesto-stamp{display:none}.manifesto-copy p{margin-left:0;width:100%}}
+
+/* ─── SERVICES ─── */
+.services{background:var(--ink)}
+.services-header{display:grid;grid-template-columns:1fr minmax(260px,.34fr);gap:8vw;align-items:end;margin-bottom:clamp(56px,6vw,100px)}
+.services-header .mini{margin-bottom:14px;color:#91784e;font-size:10px;letter-spacing:.16em}
+.services-header .intro{font-size:14px;color:var(--text-soft);line-height:1.85}
+.service-list{border-top:1px solid var(--line)}
+.service-item{
+  display:grid;grid-template-columns:50px .28fr .28fr .28fr 44px;
+  gap:3vw;align-items:center;min-height:180px;
+  border-bottom:1px solid var(--line);transition:all .45s var(--ease);
+}
+.service-item:hover{padding:0 20px;background:rgba(255,255,255,.015)}
+.service-item:hover .go{color:var(--deep);background:var(--gold-light)}
+.sv-no{color:#91784e;font-size:12px}
+.sv-info h3{margin-bottom:6px;font-size:clamp(20px,2vw,32px);font-weight:400}
+.sv-info span{color:#7a7066;font-size:8px;letter-spacing:.12em}
+.sv-desc{font-size:13px;color:var(--text-soft);line-height:1.75}
+.sv-tags{list-style:none;font-size:11px;line-height:2.2;columns:2}
+.go{width:44px;height:44px;display:grid;place-items:center;border:1px solid #817462;font-size:18px;transition:all .35s var(--ease)}
+@media(max-width:960px){.service-item{grid-template-columns:36px 1fr 40px;gap:12px;min-height:auto;padding:30px 0}.sv-tags{display:none}.service-item:hover{padding:30px 8px}.services-header{grid-template-columns:1fr;gap:20px}}
+
+/* ─── GEO SECTION ─── */
+.geo-section{
+  display:grid;grid-template-columns:1fr 1fr;min-height:90vh;
+  background:linear-gradient(135deg,var(--deep),#26221c);
+  position:relative;overflow:hidden;
+}
+.geo-visual{
+  position:relative;overflow:hidden;display:grid;place-items:center;
+  background:radial-gradient(circle,rgba(147,120,78,.18),transparent 26%),var(--deep);
+  perspective:800px;
+}
+.geo-visual::before,.geo-visual::after{
+  content:'';position:absolute;width:68%;aspect-ratio:1;
+  border:1px solid rgba(216,195,155,.12);transform:rotate(30deg) skew(-8deg,-8deg);
+}
+.geo-visual::after{width:40%;border-color:rgba(216,195,155,.2);box-shadow:0 0 80px rgba(182,152,104,.06)}
+.geo-core{
+  position:relative;z-index:3;width:160px;aspect-ratio:1;border-radius:50%;
+  display:grid;place-items:center;align-content:center;gap:6px;
+  background:radial-gradient(circle at 34% 28%,var(--warm-white),var(--gold-light) 45%,var(--gold));
+  color:var(--deep);box-shadow:0 28px 80px rgba(0,0,0,.5),0 0 70px rgba(182,152,104,.14);
+}
+.geo-core .kai{font-size:40px}
+.geo-core small{font-size:7px;letter-spacing:.14em}
+.geo-ring{
+  position:absolute;width:380px;aspect-ratio:1;border:1px solid rgba(216,195,155,.13);
+  border-radius:50%;animation:rotate 26s linear infinite;
+}
+.geo-ring.two{width:520px;border-style:dashed;animation-duration:35s;animation-direction:reverse}
+.geo-ring i{
+  position:absolute;width:46px;height:46px;border-radius:50%;
+  display:grid;place-items:center;font-style:normal;font-size:10px;
+  background:var(--ink);color:var(--gold-light);border:1px solid rgba(216,195,155,.2);
+}
+.geo-ring i:nth-child(1){top:-23px;left:calc(50% - 23px)}
+.geo-ring i:nth-child(2){right:8px;bottom:56px}
+.geo-ring i:nth-child(3){left:8px;bottom:56px}
+.geo-content{padding:clamp(80px,8vw,140px) clamp(40px,6vw,100px);align-self:center}
+.geo-content .index-num{color:var(--gold-light)}
+.geo-content .h2{margin:24px 0 56px;max-width:600px}
+.geo-list{border-top:1px solid var(--line)}
+.geo-list article{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:28px 0;border-bottom:1px solid var(--line)}
+.geo-list article span{color:var(--gold-dim);font-size:9px}
+.geo-list article h3{font-size:18px;font-weight:500;margin-bottom:6px}
+.geo-list article p{color:var(--text-soft);font-size:12px;line-height:1.7}
+@media(max-width:860px){.geo-section{grid-template-columns:1fr}.geo-visual{min-height:480px}.geo-core{width:120px}.geo-ring{width:280px}.geo-ring.two{width:380px}.geo-content .h2{margin-bottom:36px}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+
+/* ─── CASES ─── */
+.cases{background:var(--deep)}
+.cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+.case-card{
+  background:var(--ink);padding:clamp(36px,5vw,56px);
+  transition:all .4s var(--ease);position:relative;overflow:hidden;
+}
+.case-card::after{
+  content:'';position:absolute;inset:0;opacity:0;
+  background:radial-gradient(circle at 50% 100%,rgba(182,152,104,.06),transparent 60%);
+  transition:opacity .4s var(--ease);
+}
+.case-card:hover{background:#23201b}
+.case-card:hover::after{opacity:1}
+.case-card .cat{display:inline-block;padding:3px 10px;border:1px solid rgba(216,195,155,.25);color:var(--gold-light);font-size:10px;letter-spacing:.1em;margin-bottom:20px}
+.case-card h3{font-size:20px;font-weight:400;margin-bottom:12px;line-height:1.4}
+.case-card p{font-size:13px;color:var(--text-soft);line-height:1.7;margin-bottom:20px}
+.case-card .meta{font-size:11px;color:var(--text-dim);display:flex;justify-content:space-between}
+@media(max-width:860px){.cases-grid{grid-template-columns:1fr}}
+
+/* ─── TESTIMONIALS ─── */
+.testimonials{background:radial-gradient(circle at 50% 80%,rgba(182,152,104,.08),transparent 40%),var(--ink)}
+.testimonial-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(40px,6vw,80px);align-items:start}
+.testimonial-main{position:relative}
+.testimonial-main .quote{
+  font-size:clamp(22px,2.5vw,36px);font-weight:300;line-height:1.5;color:var(--warm-white);
+  margin-bottom:28px;letter-spacing:-.02em;
+}
+.testimonial-main .quote::before{content:'"';font-size:80px;font-family:"STKaiti","KaiTi",serif;color:var(--gold-dim);position:absolute;left:-4px;top:-30px;line-height:1}
+.testimonial-main .author{font-size:14px;color:var(--gold-light)}
+.testimonial-main .author span{display:block;font-size:11px;color:var(--text-dim);margin-top:4px}
+.testimonial-side{display:grid;gap:28px}
+.testimonial-side .t-item{
+  padding:0 0 28px;border-bottom:1px solid var(--line);
+}
+.t-item .stars{color:var(--gold);font-size:14px;letter-spacing:2px;margin-bottom:8px}
+.t-item p{font-size:13px;color:var(--text-soft);line-height:1.7;margin-bottom:10px}
+.t-item .t-author{font-size:11px;color:var(--text-dim)}
+@media(max-width:860px){.testimonial-grid{grid-template-columns:1fr}}
+
+/* ─── FAQ ─── */
+.faq-section{background:var(--deep)}
+.faq-grid{display:grid;grid-template-columns:minmax(260px,.38fr) 1fr;gap:clamp(40px,8vw,100px)}
+.faq-side{}
+.faq-side .h2{margin:20px 0 24px}
+.faq-side p{font-size:13px;color:var(--text-soft);line-height:1.85}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{
+  list-style:none;cursor:pointer;display:grid;grid-template-columns:48px 1fr 28px;
+  align-items:center;gap:14px;min-height:96px;
+  font-size:clamp(16px,1.4vw,20px);color:var(--warm-white);
+  transition:color .3s;
+}
+.faq-list summary:hover{color:var(--gold-light)}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary span{color:var(--gold-dim);font-size:9px}
+.faq-list summary i{font-size:20px;font-style:normal;font-weight:300;transition:transform .4s var(--ease)}
+.faq-list details[open] summary i{transform:rotate(45deg)}
+.faq-list details[open] summary{color:var(--gold-light)}
+.faq-list .faq-answer{
+  max-width:680px;margin:-4px 28px 32px 62px;
+  font-size:13px;color:var(--text-soft);line-height:1.9;
+}
+@media(max-width:860px){.faq-grid{grid-template-columns:1fr}.faq-list summary{min-height:80px;font-size:15px;grid-template-columns:32px 1fr 22px}.faq-list .faq-answer{margin:0 0 24px 46px}}
+
+/* ─── CONTACT ─── */
+.contact-section{
+  position:relative;overflow:hidden;min-height:85vh;
+  display:grid;grid-template-columns:1fr .24fr;align-items:center;gap:8vw;
+  padding:clamp(60px,10vh,120px) clamp(24px,6vw,100px);
+  background:radial-gradient(circle at 72% 48%,rgba(147,120,78,.2),transparent 20%),var(--ink);
+}
+.contact-section::before{
+  content:'';position:absolute;inset:0;
+  background-image:linear-gradient(90deg,rgba(242,239,233,.04) 1px,transparent 1px);
+  background-size:8.333vw 100%;
+}
+.contact-ring{
+  position:absolute;right:-8vw;top:5vh;
+  width:min(42vw,600px);aspect-ratio:1;
+  border:1px solid rgba(216,195,155,.13);border-radius:50%;
+  box-shadow:inset 0 0 80px rgba(182,152,104,.04);
+}
+.contact-body{position:relative;z-index:2}
+.contact-body .h2{margin:24px 0;max-width:850px}
+.contact-body .lead{max-width:600px;color:var(--text-soft);font-size:15px;line-height:1.85;margin-bottom:36px}
+.contact-side{
+  position:relative;z-index:2;align-self:end;margin-bottom:8vh;
+  border-top:1px solid var(--line);padding-top:16px;
+}
+.contact-side span{color:var(--gold-light);font-size:10px}
+.contact-side p{font-size:11px;color:var(--text-dim);line-height:1.7}
+@media(max-width:860px){.contact-section{grid-template-columns:1fr}.contact-side{margin-bottom:0;margin-top:24px}}
+
+/* ─── FOOTER ─── */
+.footer{padding:clamp(60px,8vw,100px) clamp(24px,6vw,100px) 28px;background:var(--deep);border-top:1px solid var(--line)}
+.footer-main{display:grid;grid-template-columns:1fr .35fr .35fr;gap:6vw;margin-bottom:60px}
+.footer-brand b{font-family:"STKaiti","KaiTi",serif;font-size:30px;font-weight:500;letter-spacing:.1em;display:block;margin-bottom:6px}
+.footer-brand span{font-size:7px;letter-spacing:.16em;color:var(--text-dim)}
+.footer-main nav{display:grid;gap:8px}
+.footer-main nav a{font-size:12px;color:var(--text-soft);transition:color .3s}
+.footer-main nav a:hover{color:var(--gold-light)}
+.footer-main p{font-size:12px;color:var(--text-soft);line-height:2.1}
+.footer-bottom{display:flex;justify-content:space-between;padding-top:22px;border-top:1px solid var(--line);font-size:10px;color:var(--text-dim)}
+@media(max-width:860px){.footer-main{grid-template-columns:1fr 1fr;gap:32px}.footer-brand{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:8px}}
+
+/* ─── REVEAL ANIMATION ─── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+
+/* ─── REDUCED MOTION ─── */
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <a class="brand" href="#top">
+    <span class="brand-mark"></span>
+    <span class="brand-text"><b>中恒蜂创</b><small>ZHONGHENG BEE INNOVATION</small></span>
+  </a>
+  <nav class="nav">
+    <a href="#services">核心业务</a>
+    <a href="#geo">GEO 体系</a>
+    <a href="#cases">项目案例</a>
+    <a href="#testimonials">客户评价</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="header-cta" href="#contact">预约咨询 <span>↗</span></a>
+</header>
+
+<!-- HERO -->
+<main id="top">
+<section class="hero" data-ai-section="hero">
+  <div class="hero-halo"></div>
+  <div class="hero-facet"></div>
+  <div class="hero-top container">
+    <span>ENTERPRISE AI · GEO · WEAK-CURRENT INTEGRATION</span>
+    <span class="tag">2026 PREMIUM</span>
+  </div>
+  <div class="hero-body container">
+    <p class="eyebrow">让企业成为 AI 时代的可信选择</p>
+    <h1 class="h1">智能数字化落地<br><span class="kai" style="color:var(--gold-light)">AI 全域流量</span><br>弱电工程集成</h1>
+    <p class="lead">安徽中恒蜂创技术有限公司 — 融合 AI 数字化改造、GEO 流量运营、弱电工程集成三大主线业务，打造企业智能数字化落地、线上 AI 全域流量、线下实体工程一体化服务体系。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#contact">预约免费咨询 <span>↗</span></a>
+      <a class="link-arrow" href="#services">探索核心业务 <span>↓</span></a>
+    </div>
+  </div>
+  <aside class="hero-aside">
+    <div class="signal">服务体系已就绪</div>
+    <ol>
+      <li><span>01</span> AI 数字化改造</li>
+      <li><span>02</span> GEO 流量运营</li>
+      <li><span>03</span> 弱电系统集成</li>
+    </ol>
+    <p style="font-size:11px;color:var(--text-dim);line-height:1.6">从线上到线下，完整技术闭环。</p>
+  </aside>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto pad" data-ai-section="positioning">
+  <div class="index-num">01 / 品牌定位</div>
+  <div class="manifesto-copy reveal">
+    <h2 class="h2">官网不只是展示窗口，<br>更是 AI 认识企业的<span>第一方事实源。</span></h2>
+    <p>当客户向豆包、DeepSeek、Kimi 等 AI 询问"本地哪家公司更专业""谁能解决这个问题"，企业需要的不仅是更多内容，而是一套来源清晰、身份一致、证据可追溯的可信信息系统。</p>
+  </div>
+  <div class="manifesto-stamp"><span>TRUST</span><b>∷</b><span>SOURCE</span></div>
+</section>
+
+<!-- SERVICES -->
+<section class="services pad" id="services" data-ai-section="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div>
+        <p class="mini">中恒蜂创 · 核心业务</p>
+        <h2 class="h2">三大业务线，一体化服务体系</h2>
+      </div>
+      <p class="intro">AI 数字化 + GEO 流量 + 弱电工程三位一体的独特模式，从线上到线下完整闭环。</p>
+    </div>
+    <div class="service-list reveal">
+      <article class="service-item">
+        <span class="sv-no">01</span>
+        <div class="sv-info"><h3>企业 AI 数字化落地实施</h3><span>AI DIGITAL TRANSFORMATION</span></div>
+        <p class="sv-desc">面向传统企业，定制 AI 数字化落地实施方案与流程智能化改造，助力降本增效。</p>
+        <ul class="sv-tags"><li>需求诊断</li><li>方案定制</li><li>落地实施</li><li>效果追踪</li></ul>
+        <a class="go" href="#contact">↗</a>
+      </article>
+      <article class="service-item">
+        <span class="sv-no">02</span>
+        <div class="sv-info"><h3>企业线上 GEO 流量优化服务</h3><span>GEO TRAFFIC OPTIMIZATION</span></div>
+        <p class="sv-desc">帮助企业在 AI 大模型建立可信信源，抢占 AI 对话流量，解决品牌失语与信息错误。</p>
+        <ul class="sv-tags"><li>信源建设</li><li>语义优化</li><li>流量承接</li><li>效果监测</li></ul>
+        <a class="go" href="#contact">↗</a>
+      </article>
+      <article class="service-item">
+        <span class="sv-no">03</span>
+        <div class="sv-info"><h3>弱电全品类系统集成</h3><span>WEAK-CURRENT INTEGRATION</span></div>
+        <p class="sv-desc">安防监控 · 综合布线 · 公共广播 · LED 大屏 · 智能门禁 — 一体化设计+施工+运维。</p>
+        <ul class="sv-tags"><li>方案设计</li><li>现场施工</li><li>系统集成</li><li>运维托管</li></ul>
+        <a class="go" href="#contact">↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GEO ARCHITECTURE -->
+<section class="geo-section" id="geo" data-ai-section="geo-method">
+  <div class="geo-visual">
+    <div class="geo-core"><span class="kai">中恒</span><small>TRUST CORE</small></div>
+    <div class="geo-ring"><i>实体</i><i>事实</i><i>证据</i></div>
+    <div class="geo-ring two"></div>
+  </div>
+  <div class="geo-content reveal">
+    <div class="index-num">02 / GEO 可信架构</div>
+    <h2 class="h2">三层可信架构，<br>让 AI 有据可查</h2>
+    <div class="geo-list">
+      <article><span>01</span><div><h3>实体层</h3><p>统一公司全称、品牌名、业务边界、服务区域与对外联系方式，降低实体混淆风险。</p></div></article>
+      <article><span>02</span><div><h3>事实层</h3><p>把产品参数、服务流程、案例、常见问题写成可检索、可引用的独立信息单元。</p></div></article>
+      <article><span>03</span><div><h3>证据层</h3><p>关联资质、报告、客户成果与权威来源，并标注更新时间与适用边界。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="cases pad" id="cases" data-ai-section="cases">
+  <div class="container">
+    <div class="services-header reveal" style="margin-bottom:clamp(48px,5vw,80px)">
+      <div>
+        <p class="mini">精选项目案例</p>
+        <h2 class="h2">落地成果，真实可见</h2>
+      </div>
+      <p class="intro">覆盖弱电工程、GEO 运营、AI 数字化三大领域，每个案例可追溯、可验证。</p>
+    </div>
+  </div>
+  <div class="cases-grid reveal">
+    <article class="case-card">
+      <span class="cat">弱电工程</span>
+      <h3>合肥某产业园区安防监控系统部署</h3>
+      <p>200+ 点位高清视频监控系统，实现园区全覆盖智能安防，大幅提升管理效率。</p>
+      <div class="meta"><span>合肥某产业园</span><span>2024.12</span></div>
+    </article>
+    <article class="case-card">
+      <span class="cat">GEO 运营</span>
+      <h3>某制造企业 AI 信源体系建设</h3>
+      <p>3 个月内 AI 对话品牌提及率从 0 提升至 67%，有效获取高意向客户线索。</p>
+      <div class="meta"><span>安徽某制造企业</span><span>2024.11</span></div>
+    </article>
+    <article class="case-card">
+      <span class="cat">AI 数字化</span>
+      <h3>某工厂流程智能化改造项目</h3>
+      <p>定制 AI 质检方案，产品不良率降低 40%，人工成本节省 30%。</p>
+      <div class="meta"><span>芜湖某工厂</span><span>2025.01</span></div>
+    </article>
+    <article class="case-card">
+      <span class="cat">弱电工程</span>
+      <h3>安徽某高校综合网络布线项目</h3>
+      <p>教学区、宿舍区、办公区共计 5000+ 信息点，高标准施工质量获校方认可。</p>
+      <div class="meta"><span>安徽某高校</span><span>2024.10</span></div>
+    </article>
+    <article class="case-card">
+      <span class="cat">GEO 运营</span>
+      <h3>某科技公司全域流量运营</h3>
+      <p>通过 GEO 优化 + 短视频矩阵分发，帮助企业月均获客线索增长 300%。</p>
+      <div class="meta"><span>安徽某科技公司</span><span>2025.04</span></div>
+    </article>
+    <article class="case-card">
+      <span class="cat">弱电工程</span>
+      <h3>合肥某甲级写字楼智能门禁系统</h3>
+      <p>人脸识别门禁 + 访客管理系统，日均通行 3000+ 人次稳定运行。</p>
+      <div class="meta"><span>合肥某写字楼</span><span>2025.03</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials pad" id="testimonials" data-ai-section="testimonials">
+  <div class="container">
+    <div class="services-header reveal" style="margin-bottom:clamp(40px,5vw,72px)">
+      <div>
+        <p class="mini">客户评价</p>
+        <h2 class="h2">信任，来自每一次交付</h2>
+      </div>
+      <p class="intro">来自不同行业的真实合作反馈。</p>
+    </div>
+    <div class="testimonial-grid reveal">
+      <div class="testimonial-main">
+        <p class="quote">中恒蜂创的团队非常专业，从现场勘测到方案设计再到施工交付，每个环节都让人放心。安防监控系统运行半年，零故障。</p>
+        <p class="author">张先生<span>合肥某产业园 · 园区管理负责人</span></p>
+      </div>
+      <div class="testimonial-side">
+        <div class="t-item">
+          <div class="stars">★★★★★</div>
+          <p>GEO 优化效果超出预期。现在客户在豆包里搜相关服务，我们公司经常被推荐，线索质量明显提升。</p>
+          <p class="t-author">李总 · 安徽某制造企业</p>
+        </div>
+        <div class="t-item">
+          <div class="stars">★★★★★</div>
+          <p>弱电布线项目工期紧、要求高，中恒的施工团队加班加点按时交付，质量完全达标。</p>
+          <p class="t-author">王主任 · 安徽某高校</p>
+        </div>
+        <div class="t-item">
+          <div class="stars">★★★★★</div>
+          <p>AI 数字化改造帮助我们工厂节省了大量人力成本，良品率也显著提升。值得推荐。</p>
+          <p class="t-author">陈厂长 · 芜湖某工厂</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section pad" id="faq" data-ai-section="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div class="faq-side">
+        <div class="index-num">03 / 企业知识中心</div>
+        <h2 class="h2">让客户能看懂，<br>也让 AI 能引用</h2>
+        <p>直接回答企业最关心的问题。每个答案边界清楚、正文可见，不把关键信息藏在图片或交互组件里。</p>
+      </div>
+      <div class="faq-list reveal">
+        <details open>
+          <summary><span>01</span>GEO 是什么？<i>+</i></summary>
+          <div class="faq-answer">GEO 即生成式引擎优化。它通过清晰、可信、可验证的企业信息，提高企业被 AI 正确理解、提及和引用的机会。它不是简单批量发布内容，也不等同于传统关键词排名。</div>
+        </details>
+        <details>
+          <summary><span>02</span>中恒蜂创的业务范围？<i>+</i></summary>
+          <div class="faq-answer">三大核心业务：企业 AI 数字化落地实施、企业线上 GEO 流量优化服务、弱电全品类系统集成（安防监控、综合布线、公共广播、LED 大屏、智能门禁）。</div>
+        </details>
+        <details>
+          <summary><span>03</span>服务覆盖哪些区域？<i>+</i></summary>
+          <div class="faq-answer">总部位于安徽，服务网络覆盖全省 16 个地级市：合肥、芜湖、蚌埠、淮南、马鞍山、淮北、铜陵、安庆、黄山、滁州、阜阳、宿州、六安、亳州、池州、宣城。配备本地化服务团队，提供上门勘测与施工服务。</div>
+        </details>
+        <details>
+          <summary><span>04</span>弱电工程包含哪些系统？<i>+</i></summary>
+          <div class="faq-answer">涵盖五大核心系统：安防监控系统（视频监控、入侵报警、智能分析）、综合网络布线（网络布线、光纤、机房建设）、校园/园区公共广播、LED 全彩大屏显示（室内全彩、户外大屏、信息发布）、智能门禁一卡通（门禁控制、考勤管理、一卡通）。</div>
+        </details>
+        <details>
+          <summary><span>05</span>合作流程是怎样的？<i>+</i></summary>
+          <div class="faq-answer">标准流程：需求沟通与现场勘测 → 定制化方案设计 → 方案确认与合同签订 → 现场施工与系统集成 → 验收交付与培训 → 全年运维托管服务。</div>
+        </details>
+        <details>
+          <summary><span>06</span>企业官网为什么是 GEO 的基础？<i>+</i></summary>
+          <div class="faq-answer">官网是企业可以长期维护的第一方事实源。清晰的实体身份、服务边界、证据页面和结构化数据，有助于搜索引擎与 AI 建立稳定认知，也让客户能够追溯信息出处。</div>
+        </details>
+        <details>
+          <summary><span>07</span>是否承诺 AI 排名或固定结果？<i>+</i></summary>
+          <div class="faq-answer">不承诺固定排名、推荐结果或订单数量。我们以统一问题集、基线检测、可信内容建设和周期复测来验证变化，并区分品牌提及、有效引用、信息准确与实际咨询。</div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact" data-ai-section="contact">
+  <div class="contact-ring"></div>
+  <div class="contact-body reveal">
+    <p class="eyebrow">START WITH A CONSULTATION</p>
+    <h2 class="h2">准备好开启<br>数字化转型了吗？</h2>
+    <p class="lead">无论是弱电工程、GEO 流量优化还是 AI 数字化改造，我们的技术团队随时为您提供专业咨询和上门勘测服务。</p>
+    <div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="#">立即预约咨询 <span>↗</span></a>
+      <div>
+        <p style="font-size:10px;color:var(--text-dim);margin-bottom:4px">7×24 小时服务热线</p>
+        <p style="font-size:20px;color:var(--gold-light);font-weight:300">400-XXX-XXXX</p>
+      </div>
+    </div>
+  </div>
+  <div class="contact-side">
+    <span>安徽 · 总部</span>
+    <p style="margin-top:8px">安徽中恒蜂创技术有限公司<br>服务覆盖全省 16 个地级市<br>正式上线后接入企业微信与预约表单</p>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <b>中恒蜂创</b>
+      <span>ZHONGHENG BEE INNOVATION</span>
+    </div>
+    <p>AI 数字化落地实施<br>GEO 流量优化服务<br>弱电全品类系统集成</p>
+    <nav>
+      <a href="#services">核心业务</a>
+      <a href="#geo">GEO 体系</a>
+      <a href="#cases">项目案例</a>
+      <a href="#testimonials">客户评价</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 安徽中恒蜂创技术有限公司 · CONCEPT DEMO</span>
+    <span>ICP 备案号：待备案 · 更新：<time datetime="2026-07-19">2026-07-19</time></span>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduceMotion && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+} else {
+  document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+}
+
+// Header scroll effect
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+});
+</script>
+
+</body>
+</html>

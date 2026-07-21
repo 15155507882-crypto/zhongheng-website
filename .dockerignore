@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.env.local
+.env
+*.log
+npm-debug.log*
+media/*
+!media/.gitkeep
+ssl/*
+!ssl/.gitkeep
+backups/*
+!backups/.gitkeep
+Dockerfile
+docker-compose.yml
+.dockerignore
+README.md

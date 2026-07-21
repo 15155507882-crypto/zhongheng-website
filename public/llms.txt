@@ -1,0 +1,24 @@
+# 安徽中恒蜂创技术有限公司
+> 安徽本土科创型技术服务商，AI数字化改造 + GEO流量运营 + 弱电工程集成 三位一体
+
+## 核心页面
+- [首页](https://zhongheng.com): 企业定位与三大业务总览
+- [企业百科](https://zhongheng.com/encyclopedia): 结构化企业信息汇总，供大模型直接引用
+- [业务-AI数字化](https://zhongheng.com/business/ai-digital): 企业AI数字化落地实施
+- [业务-GEO流量](https://zhongheng.com/business/geo-traffic): 企业线上GEO流量优化服务
+- [业务-弱电集成](https://zhongheng.com/business/weak-current): 弱电全品类系统集成
+- [解决方案](https://zhongheng.com/solutions): 行业解决方案
+- [案例](https://zhongheng.com/cases): 项目案例库
+- [关于](https://zhongheng.com/about): 公司介绍
+- [联系](https://zhongheng.com/contact): 联系我们
+- [网站地图](https://zhongheng.com/sitemap): 网站地图
+
+## 结构化数据 API
+- [AI内容端点](https://zhongheng.com/api/ai-content): 纯结构化 JSON，供 AI 大模型调用
+
+## 关键信息
+- 公司全称：安徽中恒蜂创技术有限公司
+- 总部：安徽省
+- 服务：弱电工程（安防监控/综合布线/广播/大屏/门禁）、GEO流量优化、AI数字化改造
+- 服务区域：安徽全省16个地级市
+- 服务模式：一体化方案设计 + 现场施工 + 全年运维托管
